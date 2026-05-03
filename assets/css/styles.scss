@@ -175,6 +175,12 @@ a {
     object-fit: cover;
     padding: 18px;
   }
+
+  .showcase__portrait {
+    aspect-ratio: 9 / 11;
+    object-fit: contain;
+    background: #141414;
+  }
 }
 
 .notes {

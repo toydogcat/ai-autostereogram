@@ -8,7 +8,7 @@ layout: default
   <div class="hero__content">
     <p class="hero__eyebrow">Magic Eye Lab</p>
     <h1>AI Autostereogram</h1>
-    <p>把黑白深度圖轉成一張可以「看進去」的自動立體圖。</p>
+    <p>把圖片或黑白深度圖轉成一張可以「看進去」的彩色自動立體圖。</p>
     <div class="hero__actions">
       <a class="button" href="{{ '/test/' | relative_url }}">線上測試文章</a>
       <a class="button button--secondary" href="{{ '/assets/generated/stereogram.png' | relative_url }}">查看範例輸出</a>
@@ -19,19 +19,33 @@ layout: default
 <main class="page">
   <section class="showcase">
     <article>
-      <h2>Depth Map</h2>
+      <h2>Sample Depth Map</h2>
       <img src="{{ '/assets/generated/depth.png' | relative_url }}" alt="Sample depth map">
     </article>
     <article>
-      <h2>Stereogram</h2>
+      <h2>Color Stereogram</h2>
       <img src="{{ '/assets/generated/stereogram.png' | relative_url }}" alt="Generated autostereogram">
+    </article>
+    <article>
+      <h2>Pica Source</h2>
+      <img class="showcase__portrait" src="{{ '/assets/generated/pica_source.png' | relative_url }}" alt="Source image used for pica depth generation">
+    </article>
+    <article>
+      <h2>Pica Texture Stereogram</h2>
+      <img class="showcase__portrait" src="{{ '/assets/generated/pica_stereogram.png' | relative_url }}" alt="Pica generated texture autostereogram">
+    </article>
+    <article>
+      <h2>Pica Color Stereogram</h2>
+      <img class="showcase__portrait" src="{{ '/assets/generated/pica_color_stereogram.png' | relative_url }}" alt="Pica generated color random dot autostereogram">
     </article>
   </section>
 
   <section class="notes">
     <h2>本地生成</h2>
-    <pre><code>python scripts/generate_stereogram.py</code></pre>
-    <p>黑色代表遠、白色代表近。可以用 <code>--depth path/to/depth.png</code> 換成自己的深度圖。</p>
+    <pre><code>python scripts/generate_stereogram.py
+python scripts/generate_stereogram.py --source-image proj_spec/pica.png --prefix pica_color --width 900 --pattern-width 120 --max-shift 34 --seed 11
+python scripts/generate_stereogram.py --source-image proj_spec/pica.png --texture proj_spec/pica.png --prefix pica --width 900 --pattern-width 120 --max-shift 34 --seed 11</code></pre>
+    <p>黑色代表遠、白色代表近。也可以用 <code>--depth path/to/depth.png</code> 換成自己的深度圖。</p>
     <p><a href="{{ '/test/' | relative_url }}">打開線上測試文章</a></p>
   </section>
 </main>
