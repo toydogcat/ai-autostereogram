@@ -1,0 +1,37 @@
+---
+layout: default
+---
+
+<section class="hero">
+  <div class="hero__image"></div>
+  <div class="hero__shade"></div>
+  <div class="hero__content">
+    <p class="hero__eyebrow">Magic Eye Lab</p>
+    <h1>AI Autostereogram</h1>
+    <p>把黑白深度圖轉成一張可以「看進去」的自動立體圖。</p>
+    <div class="hero__actions">
+      <a class="button" href="{{ '/test/' | relative_url }}">線上測試文章</a>
+      <a class="button button--secondary" href="{{ '/assets/generated/stereogram.png' | relative_url }}">查看範例輸出</a>
+    </div>
+  </div>
+</section>
+
+<main class="page">
+  <section class="showcase">
+    <article>
+      <h2>Depth Map</h2>
+      <img src="{{ '/assets/generated/depth.png' | relative_url }}" alt="Sample depth map">
+    </article>
+    <article>
+      <h2>Stereogram</h2>
+      <img src="{{ '/assets/generated/stereogram.png' | relative_url }}" alt="Generated autostereogram">
+    </article>
+  </section>
+
+  <section class="notes">
+    <h2>本地生成</h2>
+    <pre><code>python scripts/generate_stereogram.py</code></pre>
+    <p>黑色代表遠、白色代表近。可以用 <code>--depth path/to/depth.png</code> 換成自己的深度圖。</p>
+    <p><a href="{{ '/test/' | relative_url }}">打開線上測試文章</a></p>
+  </section>
+</main>

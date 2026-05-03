@@ -1,0 +1,16 @@
+name: AI Autostereogram
+title: AI Autostereogram | Magic Eye Lab
+description: 用深度圖生成自動立體圖的實驗站。
+baseurl: "/ai-autostereogram"
+url: "https://toydogcat.github.io"
+language: "zh-TW"
+markdown: kramdown
+sass:
+  style: compressed
+exclude:
+  - README.md
+  - requirements.txt
+  - scripts
+  - proj_spec
+  - vendor
+  - .bundle

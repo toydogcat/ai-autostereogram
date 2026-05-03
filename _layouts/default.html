@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="{{ site.language | default: 'zh-TW' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ site.title }}</title>
+    <meta name="description" content="{{ site.description }}">
+    <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}">
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="{{ '/' | relative_url }}" class="site-title">{{ site.name }}</a>
+      <nav>
+        <a href="{{ '/test/' | relative_url }}">Test</a>
+        <a href="{{ '/assets/generated/depth.png' | relative_url }}">Depth</a>
+        <a href="{{ '/assets/generated/stereogram.png' | relative_url }}">Output</a>
+      </nav>
+    </header>
+    {{ content }}
+    <footer class="site-footer">
+      <span>Generated with Jekyll, SASS, Liquid, and Python.</span>
+    </footer>
+  </body>
+</html>
